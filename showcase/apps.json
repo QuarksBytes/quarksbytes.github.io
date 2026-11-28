@@ -3,90 +3,22 @@
   "title": "More apps by Sy System",
   "apps": [
     {
-      "id": "go_ide",
-      "name": "Go programming app & compiler",
-      "packageName": "org.quarksgo.go_ide",
-      "icon": "icons/go_ide.png",
-      "tagline": "Go compiler + Bash shell + package manager.",
-      "description": "Write, build and run Go right on your phone. Comes with a real Go compiler, a Bash shell and a package manager, so you get real developer power on Android.",
-      "category": "Developer tools",
-      "badge": ""
-    },
-    {
-      "id": "fortran_ide",
-      "name": "Fortran programming app & IDE",
-      "packageName": "org.quarksfortran.fortran_ide",
-      "icon": "icons/fortran_ide.png",
-      "tagline": "Write and run Fortran on Android.",
-      "description": "A complete Fortran IDE for your phone: code editor, compiler and terminal in one app. Great for learning, numerical work and running classic Fortran code anywhere.",
-      "category": "Developer tools",
-      "badge": ""
-    },
-    {
-      "id": "c_ide",
-      "name": "C/C++ programming & compiler",
-      "packageName": "org.quarksc.c_ide",
-      "icon": "icons/c_ide.png",
-      "tagline": "C and C++ compiler and IDE.",
-      "description": "Write, compile and run C and C++ programs on Android with a full code editor, terminal and Git support.",
-      "category": "Developer tools",
-      "badge": ""
-    },
-    {
-      "id": "umbrella_ai",
-      "name": "Umbrella: Offline AI Chat LLM",
-      "packageName": "com.quarks_umbrella.umbrella_ai",
-      "icon": "icons/umbrella_ai.png",
-      "tagline": "Private AI chat that runs offline.",
-      "description": "Chat with AI models that run entirely on your device. No internet needed, and your conversations never leave your phone.",
-      "category": "AI",
-      "badge": ""
-    },
-    {
       "id": "arduino_simulator",
       "name": "Arduino Simulator with Sensors",
       "packageName": "com.sytk.tinkerkit",
-      "icon": "icons/arduino_simulator.png",
+      "icon": "icons/arduino_simulator.webp",
+      "image": "description_images/arduino_simulator.webp",
       "tagline": "Build and simulate Arduino circuits.",
       "description": "Design Arduino projects with sensors and components, write the code and simulate it on your phone before touching real hardware.",
       "category": "Education",
       "badge": ""
     },
     {
-      "id": "vpn_tunnel",
-      "name": "WireGuard V2Ray VPN & SSH",
-      "packageName": "org.quarksvpn.vpn_tunnel",
-      "icon": "icons/vpn_tunnel.png",
-      "tagline": "WireGuard, V2Ray and SSH tunnels.",
-      "description": "One app for your own tunnels: connect with WireGuard, V2Ray or SSH using your own servers and configs.",
-      "category": "Tools",
-      "badge": ""
-    },
-    {
-      "id": "ai_voice_caption",
-      "name": "AI Voice Generator & Caption",
-      "packageName": "com.syvca.video_caption_adder",
-      "icon": "icons/ai_voice_caption.png",
-      "tagline": "AI voiceovers and auto captions.",
-      "description": "Generate natural AI voiceovers and add captions to your videos automatically. Made for creators and short videos.",
-      "category": "Video",
-      "badge": ""
-    },
-    {
-      "id": "budget_auto_tracker",
-      "name": "Budget Auto Tracker",
-      "packageName": "com.quarks.budgetautotrack",
-      "icon": "icons/budget_auto_tracker.png",
-      "tagline": "Track spending automatically.",
-      "description": "Keep your budget on track with automatic expense tracking, simple categories and clear summaries of where your money goes.",
-      "category": "Finance",
-      "badge": ""
-    },
-    {
       "id": "chess",
       "name": "Immersive Chess: Chess Battles",
       "packageName": "com.syc.chess",
-      "icon": "icons/chess.png",
+      "icon": "icons/chess.webp",
+      "image": "description_images/immersive_chess.webp",
       "tagline": "Chess with immersive battles.",
       "description": "Play chess with immersive battle animations. Challenge the computer or a friend and sharpen your game.",
       "category": "Games",
@@ -96,10 +28,55 @@
       "id": "arrow_puzzle",
       "name": "Arrow Puzzle Escape",
       "packageName": "com.quarksarrow.arrow_puzzle",
-      "icon": "icons/arrow_puzzle.png",
+      "icon": "icons/arrow_puzzle.webp",
+      "image": "description_images/arrow_puzzle.webp",
       "tagline": "Slide the arrows, find the way out.",
       "description": "A relaxing brain puzzle: move the arrows in the right order to clear the board and escape. Hundreds of levels to solve.",
       "category": "Games",
+      "badge": ""
+    },
+    {
+      "id": "ai_voice_caption",
+      "name": "AI Voice Generator & Caption",
+      "packageName": "com.syvca.video_caption_adder",
+      "icon": "icons/ai_voice_caption.webp",
+      "image": "description_images/ai_voiceover.webp",
+      "tagline": "AI voiceovers and auto captions.",
+      "description": "Generate natural AI voiceovers and add captions to your videos automatically. Made for creators and short videos.",
+      "category": "Video",
+      "badge": ""
+    },
+    {
+      "id": "vpn_tunnel",
+      "name": "WireGuard V2Ray VPN & SSH",
+      "packageName": "org.quarksvpn.vpn_tunnel",
+      "icon": "icons/vpn_tunnel.webp",
+      "image": "description_images/vpn.webp",
+      "tagline": "WireGuard, V2Ray and SSH tunnels.",
+      "description": "One app for your own tunnels: connect with WireGuard, V2Ray or SSH using your own servers and configs.",
+      "category": "Tools",
+      "badge": ""
+    },
+    {
+      "id": "budget_auto_tracker",
+      "name": "Budget Auto Tracker",
+      "packageName": "com.quarks.budgetautotrack",
+      "icon": "icons/budget_auto_tracker.webp",
+      "image": "description_images/budget_tracker.webp",
+      "tagline": "Track spending automatically.",
+      "description": "Keep your budget on track with automatic expense tracking, simple categories and clear summaries of where your money goes.",
+      "category": "Finance",
+      "badge": ""
+    },
+    {
+      "id": "umbrella_ai",
+      "name": "Umbrella: Offline AI Chat LLM",
+      "packageName": "com.quarks_umbrella.umbrella_ai",
+      "icon": "icons/umbrella_ai.webp",
+      "image": "description_images/umbrella_ai.webp",
+      "tagline": "Private AI chat that runs offline.",
+      "description": "Chat with AI models that run entirely on your device. No internet needed, and your conversations never leave your phone.",
+      "category": "AI",
       "badge": ""
     }
   ]
